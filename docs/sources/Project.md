@@ -81,7 +81,7 @@ configuration:
   their specific, immutable commit SHA to prevent upstream code tampering.
 * **Secure your workflows:** For an in-depth blueprint on eliminating injection vulnerabilities and
   securing secrets, review and implement the strategies outlined in the
-  [Wiz GitHub Actions Security Guide](https://wiz.io).
+  [Wiz GitHub Actions Security Guide](https://www.wiz.io/blog/github-actions-security-guide).
 
 ### Secure the Deployment Pipeline
 
